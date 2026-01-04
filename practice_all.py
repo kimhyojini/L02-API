@@ -112,7 +112,40 @@ word2 = 'python'
 # for i in range(3):
 #     print("안녕")
 
-names = ["james", "meams", "hens"]
+# names = ["james", "meams", "hens"]
 
-for i in range(len(names)):
-    print(names[i])
+# for i in range(len(names)):
+#     print(names[i])
+
+# numbers = [1,2,3,4,5]
+
+# for number in numbers:
+#     print(number)
+#     if number == 3:
+#         print("반복을 종료합니다.")
+#         break
+
+# numbers = [1,2,3,4,5]
+# target = 3
+
+# for num in numbers:
+#     if num == target:
+#         print(f"{target}을(를) 찾았습니다!")
+#          break
+# else:
+#     print(f"{target}을(를) 찾지 못했습니다.")
+
+# numbers = [1,2,3,4,5]
+# odds = []
+# for number in numbers:
+#     if number % 2 == 0:
+#         continue #아래를 실행하지 않고 다음 반복으로 넘어감
+#     else:
+#         odds.append(number)
+# print(odds)
+
+numbers = [1,2,3,4,5]
+for number in numbers:
+    print(number)
+    if number == 3:
+        pass
